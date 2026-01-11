@@ -232,6 +232,7 @@ std::unordered_map<std::string, uint32_t> keys = {
     {"AggressivePersonalityProfile", PERSISTENT},
     {"AlertVolumeControl", PERSISTENT},
     {"AlwaysOnLateral", PERSISTENT},
+    {"BenchMode", PERSISTENT},
     {"AlwaysOnLateralLKAS", PERSISTENT},
     {"AlwaysOnLateralMain", PERSISTENT},
     {"AMapKey1", PERSISTENT | DONT_LOG},
